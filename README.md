@@ -8,7 +8,7 @@ Analista de Datos &nbsp;·&nbsp; Business Intelligence
 
 <br>
 
-[LinkedIn](https://www.linkedin.com/in/gerahado/) &nbsp;|&nbsp; [CV](./GerardoHaroAnalistaDatos.pdf) &nbsp;|&nbsp; [Email](mailto:gerardo.data.bi@gmail.com) &nbsp;|&nbsp; [GitHub](https://github.com/GerardoHaroo?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/gerahado/) &nbsp;|&nbsp; [CV](https://github.com/GerardoHaroo/GerardoHaroo/blob/main/GerardoHaroAnalistaDatos.pdf) &nbsp;|&nbsp; [Email](mailto:gerardo.data.bi@gmail.com) &nbsp;|&nbsp; [GitHub](https://github.com/GerardoHaroo?tab=repositories)
 
 </div>
 
